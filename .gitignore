@@ -33,7 +33,10 @@ wandb/
 
 # Local research notes and generated reports are never published.
 /docs/
+/doc/
+/manisoft_prior_knowledge/
 /private_notes/
 *.private.md
 prompt.md
 artifacts/
+/fig/

@@ -1,0 +1,53 @@
+{
+  "rlkit": {
+    "remote": "https://github.com/rail-berkeley/rlkit.git",
+    "commit": "ac45a9db24b89d97369bef302487273bcc3e3d84",
+    "files": {
+      "examples/awac/mujoco/awac1.py": "3cbfcba9a43b4fe78dd9a94966f67cee7e28fd095a50e60841e6fb3afe07a619",
+      "examples/awac/hand/awac1.py": "9cd9a76a50978f4237d69a934a5557a270268d3bec1f06f84f9250916f6c875e",
+      "rlkit/torch/sac/awac_trainer.py": "75a54896a1ccffbe5e82eb3fc3adbb9ec5b5cc41d5d6b2f1f6b6ea112ca82784",
+      "rlkit/torch/sac/policies/gaussian_policy.py": "4ac199189b028ab201075242ce3ac168678fd946c02fc3ab4cc787a2ed7feba9",
+      "rlkit/torch/networks/mlp.py": "eb961bce5bd0e35c51021bca6d0844e59be15f502fae07deb6c714e2b2719898",
+      "rlkit/torch/pytorch_util.py": "8b78ee7fc1fab9105a9f9f19c27963782e155448fbb6599610e8e3b705f90fc8"
+    }
+  },
+  "iql": {
+    "remote": "https://github.com/ikostrikov/implicit_q_learning.git",
+    "commit": "09d700248117881a75cb21f0adb95c6c8a694cb2",
+    "files": {
+      "configs/mujoco_config.py": "fb52e837368188e074fa0a4424a10b49f41446121fc3453f205c409dd5377f56",
+      "configs/antmaze_finetune_config.py": "4a45b6f21f609fe7fe668aa7635c6a8a935509c2aed601a53510a1d660cd2a64",
+      "learner.py": "38904b33de49cad8d238cc1244fb21ea76ac4289fb074e67534126c15810ab4e",
+      "actor.py": "765821a6220ec10c66c44b7c773fa0fa208247ab0adb4034d1803f9bfafc27c1",
+      "critic.py": "af1492ac7787898311a8f66c11062b4ffc9cb172245efbc812362e4705691ecb",
+      "policy.py": "424e4cfea0f3551f214b959a68d4a74665ecab420033378164f471062e8ff940",
+      "common.py": "52d33b601243865b1b4bec1e16df4ee880b285ba5a9a866513da39e441791eb9",
+      "value_net.py": "0347fdd289a721dc08bc78f4caa9049fb4e3e7aa8e5d3fa24d1948b51bb629f8",
+      "train_finetune.py": "e5d1365e38a7b40e951e5696e56187b77c75f69dd01bcef11121d4f8d2b76334"
+    }
+  },
+  "calql": {
+    "remote": "https://github.com/nakamotoo/Cal-QL.git",
+    "commit": "ac6eafec22e8d60836573e1f488c7f626ce8a77e",
+    "files": {
+      "scripts/run_adroit.sh": "cebd2247eb277d5700f785f39b9185321512447c14722ba6c1a0985d7f419ce4",
+      "JaxCQL/conservative_sac.py": "781621da415b34e1c435351410d2a5ea2e7a723c9b558951ead0c51613816d89",
+      "JaxCQL/conservative_sac_main.py": "04d316e1742951c46eadfafd1c12b04f3a8b0607293e79a5d0e87938832ed6da",
+      "JaxCQL/model.py": "bd67867fef15db3aebd41f710a6094895f596fd51d54cd87d65c57741effd9ba"
+    }
+  },
+  "rlpd": {
+    "remote": "https://github.com/ikostrikov/rlpd.git",
+    "commit": "c90fd4baf28c9c9ef40a81460a2e395092844f88",
+    "files": {
+      "README.md": "fcf75cb9c1cd40ee9d638ea43b297af625afc1ef4e55356fc9d3c85568836985",
+      "configs/rlpd_config.py": "09593485a4d012672d1bf3fdd5eb0d448f5fa587ba4973dca4e2ae942ea8f2c0",
+      "configs/sac_config.py": "9366bc79e19c1b5fe46c5edaaf6aa4a22daf6b30318118bc00914227366ee46c",
+      "configs/td_config.py": "52271025b049a76c6c42068393e9f05861490d7ecfe2d104ffc260be7eb2a29b",
+      "train_finetuning.py": "b6ba759c010464d79cd5a2c48ebf3a09884c36dc44480d969653a6fc92f85905",
+      "rlpd/agents/sac/sac_learner.py": "2e18b33c2c0e0b44196824e9ce79922f00e5ef0deee07d789f02ecf432c2fcc1",
+      "rlpd/distributions/tanh_normal.py": "db0e011de7892d9332f0a94ee118c433abaec34b2c5888c9e5b67c278ed55b90",
+      "rlpd/networks/mlp.py": "39b8f7412a87b9a00555f35fe06edebe2aa075657084cff4ecca673ed4c955d9"
+    }
+  }
+}

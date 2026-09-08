@@ -1,0 +1,3 @@
+# Frozen training bundles are hashed byte-for-byte in saved checkpoints.
+# Never perform CRLF conversion when cloning this directory on Windows.
+* -text

@@ -1,0 +1,95 @@
+schema_version: 1
+backend:
+  dt: 0.0002
+  enable_damping: true
+  enable_friction: false
+  enable_gravity: true
+  fix_robot_end: true
+  type: ElasticaBackend
+environment:
+  max_step: 220000
+  update_interval: 100
+renderer: null
+softrobot:
+  asset: softrobot
+  size: [-1, -0.8]
+  damping_constant: 7
+  density: 1000
+  direction: [0, 0, 1]
+  length: 1
+  normal: [1, 0, 0]
+  num_elements: 20
+  poisson_ratio: 0.5
+  radius: 0.045
+  start: [0, 0, 0]
+  youngs_modulus: 2000000.0
+  gripper: null
+objects: []
+task:
+  type: kinematic_push_around_obstacle
+  control_dt: 0.02
+  table:
+    surface_z: 0.10
+    collision_surface_z: 0.00
+    x_bounds: [-0.30, 0.30]
+    y_bounds: [0.40, 0.75]
+  obstacle:
+    minimum: [-0.40, 0.27, 0.00]
+    maximum: [0.04, 0.29, 1.30]
+  target:
+    initial_center: [-0.05, 0.59, 0.1397679]
+    size: [0.08, 0.08, 0.08]
+  goal_center: [-0.1344167, 0.5861164, 0.1397679]
+  goal_radius: 0.020
+  work_z_bounds: [0.10, 0.50]
+  route:
+    side_x: 0.34
+    before_y: 0.23
+    after_y: 0.34
+    high_z: 0.30
+    after_high_z: 0.25
+    side_low_z: 0.15
+    contact_z: 0.1397679
+    waypoint_tolerances: [0.08, 0.10, 0.08]
+  contact:
+    tip_radius: 0.045
+    margin: 0.01
+    latch: true
+  collision:
+    scope: whole_arm
+    arm_radius: 0.045
+    safety_margin: 0.0
+    terminate: true
+  success_streak: 8
+  reward:
+    route_progress: 0.0
+    object_progress: 1000.0
+    step: -0.4
+    action: 0.0
+    contact: 10.0
+    success: 100.0
+    collision: -10.0
+    object_proximity: 0.4
+    tip_proximity: 0.4
+    tip_proximity_before_contact_only: true
+    proximity_distance_scale: 0.50
+visualization:
+  table:
+    center: [0.0, 0.59, 0.0925]
+    size: [0.48, 0.20, 0.018]
+    rgba: [0.095, 0.105, 0.12, 1.0]
+  obstacle:
+    rgba: [0.56, 0.60, 0.64, 1.0]
+  softrobot:
+    alternating_rgba:
+      - [0.16, 0.18, 0.20, 1.0]
+      - [0.25, 0.27, 0.29, 1.0]
+  target:
+    rgba: [0.94, 0.47, 0.055, 1.0]
+  goal:
+    rgba: [0.08, 0.86, 0.93, 0.72]
+  camera:
+    lookat: [-0.04, 0.39, 0.34]
+    distance: 1.46
+    azimuth: 155.0
+    elevation: -24.0
